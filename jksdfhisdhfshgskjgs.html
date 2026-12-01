@@ -50,6 +50,13 @@
             line-height: 1.6;
         }
 
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
         .home-button {
             display: inline-block;
             padding: 12px 25px;
@@ -64,14 +71,32 @@
         .home-button:hover {
             background-color: #26af5f;
         }
+
+        .contact-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #1e90ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-button:hover {
+            background-color: #1c7ed6;
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <h1 class="error-code">404</h1>
         <h2>අපොයි! පිටුව සොයාගත නොහැක</h2>
-        <p>ඔබ සොයන පිටුව ඉවත් කර ඇත, එහි නම වෙනස් කර ඇත හෝ තාවකාලිකව අක්‍රිය කර ඇත.</p>
-        <a href="/" class="home-button">මුල් පිටුවට යන්න</a>
+        <p>ඔබ සොයන පිටුව ඉවත් කර ඇත, එහි නම වෙනස් කර ඇත හෝ තාවකාලිකව අක්‍රිය කර ඇත. වැඩිදුර තොරතුරු සඳහා කරුණාකර පහත බොත්තම ඔස්සේ පිවිස Admin සම්බන්ධ කර ගන්න.</p>
+        <div class="button-group">
+            <a href="/" class="home-button">මුල් පිටුවට යන්න</a>
+            <a href="https://kinarachamara.com/contact" class="contact-button">Admin සම්බන්ධ කර ගන්න</a>
+        </div>
     </div>
 </body>
 </html>
